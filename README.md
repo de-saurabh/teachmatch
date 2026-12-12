@@ -127,3 +127,7 @@ The dev Postgres runs on **port 5434**, not the default 5432 — deliberately, t
 | api (tests) | `apps/api/.env.test` | points at the `postgres-test` docker service, already committed (no secrets) |
 | web | `apps/web/.env` | `VITE_API_URL` — copy from `.env.example` |
 | mobile | `apps/mobile/.env` | `EXPO_PUBLIC_API_URL` — copy from `.env.example`; on a physical device over Expo Go, swap `localhost` for your machine's LAN IP |
+
+## License
+
+[MIT](LICENSE)
